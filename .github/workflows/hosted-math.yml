@@ -27,8 +27,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '6e4c646498842b2b5db033c13e1e8d8d0593d5fd'
-      PROOF_PAGE: 'science/receiver.md'
+      CAPTURE_REVISION: 'deb88e1a020fd576ec903c8fde8270401f7d8b57'
+      PROOF_PAGE: 'science/coherent.md'
     steps:
       - name: Check out validation helper source
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
