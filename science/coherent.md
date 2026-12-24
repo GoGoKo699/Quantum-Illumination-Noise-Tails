@@ -44,7 +44,7 @@ First consider a thermal product of incident brightness $`v\gt0`$. Grant the rec
 Go further and supply the classical vector of **total received amplitudes** in that mixture. A receiver can simulate the actual return by preparing the indicated coherent state. The vector does not separately reveal which part was noise. Projecting onto the real displacement direction gives a real Gaussian test of variance $`\mu/2`$ and distance $`\sqrt\kappa\Vert\alpha\Vert`$. With $`\Phi`$ the standard normal distribution function its error is
 
 ```math
-\Phi\left(-\sqrt{\frac{\kappa\Vert\alpha\Vert^2}{2\mu}}\right).
+\Phi\left(-\Vert\alpha\Vert\sqrt{\kappa/(2\mu)}\right).
 ```
 
 This is convex and decreasing in energy. Its derivative at positive energy is a negative constant times an inverse square root times a decaying exponential. Jensen's inequality allows replacement by the budget $`N`$ in a lower bound even for unbounded randomized energies. When $`N/v\to\infty`$, the negative log of this lower bound is
@@ -62,7 +62,7 @@ For a useful check, fix the cap at a positive $`B`$. The coherent heterodyne rat
 \le\liminf E_N\le\limsup E_N\le\frac{a}{4B}.
 ```
 
-The truncation cost is negligible by the same estimate as in the quantum proof. Taking the high-brightness limit after the dilute limit makes both bounds asymptotic to $`a/(4B)`$, while $`\beta(B)\sim a/B`$. Thus the hard-cap comparison recovers the factor of four in this order of limits.
+The truncation cost is negligible by the same estimate as in the quantum proof. Now let the cap grow. Both bounds are asymptotic to $`a/(4B)`$, while $`\beta(B)\sim a/B`$. Thus the hard-cap comparison recovers the factor of four in this order of limits.
 
 ## Optimizing over burst brightness
 

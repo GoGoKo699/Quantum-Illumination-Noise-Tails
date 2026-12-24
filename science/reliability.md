@@ -42,12 +42,7 @@ from independent vacuum modes. Dividing this noise by $`\sqrt{1-\kappa}`$ gives 
 
 A receiver supplied with the state before amplification can simulate the amplifier. Also average the unknown phase uniformly to lower bound the worst-phase risk. This removes cross terms between distinct **total** signal photon numbers. Write $`\rho_{I,n}`$ for the subnormalized idler marginal of the input block of total number $`n`$. Its trace is the input number probability.
 
-After pure loss, the null has vacuum on the return and idler marginal $`\sum_n\rho_{I,n}`$. The alternative is block diagonal in total surviving number, since lost sectors of different number are orthogonal. Its vacuum block has idler part
-
-```math
-T=\sum_n(1-\eta)^n\rho_{I,n}
-\le\sum_n\rho_{I,n}.
-```
+After pure loss, the null has vacuum on the return and idler marginal $`\sum_n\rho_{I,n}`$. The alternative is block diagonal in total surviving number, since lost sectors of different number are orthogonal. Its vacuum block has idler part $`T=\sum_n(1-\eta)^n\rho_{I,n}\le\sum_n\rho_{I,n}`$.
 
 Indeed when all photons are lost, the lost port carries the original signal state with an amplitude factor depending only on the total number. Inside the vacuum sector the null dominates the alternative in positive order. Outside it the null has no support. The best pre-amplification decision therefore has error $`\mathrm{Tr}(T)/2`$. Convexity in $`n`$ and the mean energy budget imply
 
