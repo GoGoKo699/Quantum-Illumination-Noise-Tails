@@ -1,0 +1,23 @@
+# Quantum illumination under background bursts
+
+> How do guarantees about a correlated optical background determine the best detection error?
+
+## Read by question
+
+- [Main result](README.md) gives the regime table, receiver and resource boundary.
+- [Physical story](science/README.md) compares two burst scales at reflectivity one half.
+- [Experiment](science/model.md) defines the minimax classes, the photon budgets and Theorems 1–3.
+- [Receiver](science/receiver.md) derives the fixed-number preparation, return-conditioned idler count and bounds uniform in brightness.
+- [Converse](science/reliability.md) proves the general tail law and the exact mean-only quantum constant by phase averaging and thermal truncation.
+- [Coherent waveforms](science/coherent.md) proves the Weibull comparison, including a private random direction and a converse for randomized energies.
+- [Milestones](learning/MILESTONES.md) maps the thirty questions in dependency order.
+- [Bridge](learning/README.md) connects Weedbrook et al. to the optical model and works out two modes.
+- [Attribution](references/RELATED_WORK.md) distinguishes inherited thermal and receiver results from the uncertainty-class claims.
+- [Sources](references/bibliography.bib) gives structured bibliographic records.
+- [Reproduction](verification/README.md) explains the finite tests and their limitations.
+
+## Preserve the distinctions
+
+The same independent bath enters both hypotheses. The null signal port receives vacuum. The phase is unknown and common. Incident brightness differs from returned noise. The signal-energy budget grows while energy per mode vanishes. Transmitters are parallel. The receiver can use collective measurements. Stored photons, source preparation and mode control are real resources outside the transmitted-energy comparison.
+
+The tail law concerns the leading negative log error. The mean-only quantum result is a sharper statement about the error itself. The Weibull ratio is between optimized negative logs at fixed positive tail power. The mean-only classical prefactor and the exact fixed-cap classical rate remain open here.
