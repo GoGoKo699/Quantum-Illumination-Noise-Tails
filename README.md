@@ -4,6 +4,12 @@
 
 Send $`N`$ photons across $`M`$ modes with $`N\to\infty`$ and $`N/M\to0`$. The power reflectivity $`\kappa`$ is fixed and the common phase is unknown. The same independent background enters both experiments. With no target, the signal input to the mixer is vacuum.
 
+## A sharp coherent-state benchmark for a mean noise bound
+
+With only a positive mean bound B, the [optimal coherent-state error](science/extension.md) is asymptotic to C B/(aN), where 0.57265 < C < 0.57268. The best coherent transmitter therefore incurs between 3.113 and 3.114 times the asymptotic quantum error. A private random waveform and heterodyne receiver attain the classical constant without knowing the burst brightness.
+
+[Worked exercise](learning/MILESTONES.md) · [Finite check](verification/check_extension.py)
+
 ## Three regimes
 
 Let $`X`$ be the total bath photon number divided by $`M`$ before mixing. Write $`a=\kappa/(1-\kappa)`$ and $`P_Q`$ for the optimal worst-case equal-prior quantum error.

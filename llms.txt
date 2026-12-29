@@ -20,4 +20,11 @@
 
 The same independent bath enters both hypotheses. The null signal port receives vacuum. The phase is unknown and common. Incident brightness differs from returned noise. The signal-energy budget grows while energy per mode vanishes. Transmitters are parallel. The receiver can use collective measurements. Stored photons, source preparation and mode control are real resources outside the transmitted-energy comparison.
 
-The tail law concerns the leading negative log error. The mean-only quantum result is a sharper statement about the error itself. The Weibull ratio is between optimized negative logs at fixed positive tail power. The mean-only classical prefactor and the exact fixed-cap classical rate remain open here.
+The tail law concerns the leading negative log error. The mean-only quantum result is a sharper statement about the error itself. The Weibull ratio is between optimized negative logs at fixed positive tail power. The mean-only classical prefactor is fixed by the radial comparison in science/extension.md. The exact fixed-cap classical rate remains open.
+
+## A sharp coherent-state benchmark for a mean noise bound
+
+With only a positive mean bound B, the [optimal coherent-state error](science/extension.md) is asymptotic to C B/(aN), where 0.57265 < C < 0.57268. The best coherent transmitter therefore incurs between 3.113 and 3.114 times the asymptotic quantum error. A private random waveform and heterodyne receiver attain the classical constant without knowing the burst brightness.
+- Derivation and limits — science/extension.md
+- Worked exercise — learning/MILESTONES.md
+- Numerical checks — verification/check_extension.py

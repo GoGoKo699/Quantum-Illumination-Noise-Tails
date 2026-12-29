@@ -27,3 +27,7 @@ This is a leading-order calculation. The [finite table](../verification/README.m
 A bound on average background flux could be consistent with a bright event affecting a whole block. Exponential reliability needs enough information to suppress that possibility on the signal-energy scale. For example, if the probability of exceeding some fixed brightness is at most $`e^{-cN}`$ with $`c\gt0`$, the proof of Theorem 1 gives exponential reliability by separating that event. Conversely, for classes defined solely by the stated tail bounds, if $`L\ge cN`$, any fixed $`b`$ with $`\beta(b)\lt c/2`$ must satisfy $`h(b)\ge cN/2`$.
 
 The theory treats a specified uncertainty class. It does not infer a tail bound from a finite calibration record. Brightness drift during a block, reference leakage to the environment, and loss in idler storage each require care. Arbitrary correlations *within the independent bath* are already allowed. Feedback to the transmitter, a bath coupled to the chosen private waveform, and an unknown changing phase are separate models.
+
+## A sharp coherent-state benchmark for a mean noise bound
+
+With only a positive mean bound B, the [optimal coherent-state error](extension.md) is asymptotic to C B/(aN), where 0.57265 < C < 0.57268. The best coherent transmitter therefore incurs between 3.113 and 3.114 times the asymptotic quantum error. A private random waveform and heterodyne receiver attain the classical constant without knowing the burst brightness.

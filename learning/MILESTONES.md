@@ -128,6 +128,12 @@ Combine M23, M27 and M28. Balance the increasing rarity cost against the decreas
 
 ### M30. What should an experimenter expect from a background guarantee?
 
-Use M10, M23, M25 and M29 to reconstruct the [three regimes](../README.md#three-regimes). Explain why an exponential tail gives a factor of two in negative log error, why the mean alone gives inverse-energy error, and which [coherent constants](../science/coherent.md#which-advantage-survives) remain open. Finish by naming the [storage and phase assumptions](../README.md#scope) behind those predictions.
+Use M10, M23, M25 and M29 to reconstruct the [three regimes](../README.md#three-regimes). Explain why an exponential tail gives a factor of two in negative log error, why the mean alone gives inverse-energy error, and why the [mean-only constant](../science/extension.md) leaves the [fixed-cap optimum](../science/coherent.md#which-advantage-survives) open. Finish by naming the [storage and phase assumptions](../README.md#scope) behind those predictions.
 
 Return to the [learning guide](README.md) for the route from the review to the full proofs.
+
+## Apply the final milestone
+
+**Separate phase averaging from noise revelation.** In the bright thermal burst, knowing the signal label and the total returned amplitude leaves a circular Gaussian shift of unknown phase. Show that the likelihood ratio for squared radius x is exp(−s) I₀(2√(sx)) by integrating the phase. Revealing the incident noise separately would instead allow exact subtraction and could remove the intended obstruction.
+
+[Full derivation](../science/extension.md) · [Overview](../README.md)

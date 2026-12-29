@@ -67,7 +67,7 @@ Replace the entire family of probability bounds by $`\mathbb E X\le B`$ for fixe
 \lim N P_Q=\frac{B}{2ea}.
 ```
 
-Also $`P_C=\Theta(1/N)`$. The classical prefactor is left open. Applying Theorem 1 to the Markov tail would give a different admissible class and would lose the prefactor. If $`B=0`$ the bath is vacuum and the hard cap applies.
+Also $`P_C=\Theta(1/N)`$. The [sharp coherent benchmark](extension.md) gives the prefactor C B/a with 0.57265 < C < 0.57268. Applying Theorem 1 to the Markov tail would give a different admissible class and would lose the prefactor. If $`B=0`$ the bath is vacuum and the hard cap applies.
 
 ## What is optimized
 
