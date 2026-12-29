@@ -30,3 +30,7 @@ For the quantum bound, allow relative gamma deviations d = N to power −1/4 and
 Both conditional upper bounds increase with brightness. The tail assumption makes h of the random brightness stochastically smaller than a unit-mean exponential variable. The script sums the exponential masses of 8192 intervals times right-endpoint bounds and charges the remaining tail probability in full. The calculations use floating-point arithmetic without certified rounding.
 
 At N = 16777216 the cost ratio Lq/Lc is about 2.001 for p = 1 and 2.534 for p = 2. The limiting ratios are 2 and 2.519842. The quantum bound Qlb/Q0 is still only about 0.781 and 0.752 respectively. Agreement of the optimized costs with their leading terms does not establish a finite-size advantage or prove the asymptotic theorem.
+
+## A sharp coherent-state benchmark for a mean noise bound
+
+From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.
