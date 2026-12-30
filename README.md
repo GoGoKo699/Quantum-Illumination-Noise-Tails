@@ -36,6 +36,10 @@ Prepare equal amplitudes for every way to distribute the photons, keeping a matc
 
 [Learning guide](learning/README.md) · [30 milestones](learning/MILESTONES.md) · [Related work](references/RELATED_WORK.md) · [Reader guide](llms.txt)
 
+## When the quantum advantage survives only in the error ratio
+
+Under a power-law bound with index $`p\gt0`$ on background brightness, both the best quantum transmitter and the best mixture of coherent transmitters have error of order $`N^{-p}`$. Coherent error divided by quantum error tends to a constant strictly greater than one, even when the mean background is unbounded. [Proof and example](science/power-tails.md)
+
 ## Reproduce the checks
 
 Follow the [verification instructions](verification/README.md) for the two-mode beam-splitter calculation and the finite bounds. These check specific identities and constants. The proofs control the joint limit, including sequences where the number of modes per photon grows very slowly.
