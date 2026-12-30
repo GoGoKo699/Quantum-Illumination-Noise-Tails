@@ -28,3 +28,9 @@ With only a positive mean bound B, the [optimal coherent-state error](science/ex
 - Derivation and limits — science/extension.md
 - Worked exercise — learning/MILESTONES.md
 - Numerical checks — verification/check_extension.py
+
+## When the quantum advantage survives only in the error ratio
+
+[Result, assumptions and limitations](science/power-tails.md) · [Worked question](learning/README.md) · [Finite check](verification/check_power_tails.py)
+
+At tail index one, put brightness on every admissible scale. Compare the integral of missed returns against a single rare bright pulse. Which part of the coherent observation still carries an unknown phase?

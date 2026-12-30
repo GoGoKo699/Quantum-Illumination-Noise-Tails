@@ -46,3 +46,9 @@ b+\frac{N}{b}-2\sqrt N
 The square identifies the most troublesome brightness. The [upper bound](../science/reliability.md#averaging-the-upper-bound) shows why a continuum of possible bursts cannot change this leading cost. The [lower bound](../science/reliability.md#putting-a-thermal-branch-inside-the-class) constructs a physical bath close enough to that brightness. Both steps are needed to pass from a calculation at one brightness to an optimal guarantee.
 
 Finally, take away the tail promise. One burst of brightness $`BN`$ with probability $`1/N`$ can consume the entire mean budget $`B`$. Read the [mean-only argument](../science/reliability.md#why-the-mean-only-constant-is-sharp) to see where the equal prior contributes its factor of one half. The review supplies the optical language. The fixed-number receiver, uniform probability estimates and optimization over allowed backgrounds are developed in the linked proofs.
+
+## When the quantum advantage survives only in the error ratio
+
+At tail index one, put brightness on every admissible scale. Compare the integral of missed returns against a single rare bright pulse. Which part of the coherent observation still carries an unknown phase?
+
+[Work through the argument](../science/power-tails.md) · [Check a finite case](../verification/check_power_tails.py)
