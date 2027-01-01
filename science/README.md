@@ -31,3 +31,7 @@ The theory treats a specified uncertainty class. It does not infer a tail bound 
 ## A sharp coherent-state benchmark for a mean noise bound
 
 With only a positive mean bound B, the [optimal coherent-state error](extension.md) is asymptotic to C B/(aN), where 0.57265 < C < 0.57268. The best coherent transmitter therefore incurs between 3.113 and 3.114 times the asymptotic quantum error. A private random waveform and heterodyne receiver attain the classical constant without knowing the burst brightness.
+
+## [Which noise budget controls a hidden burst?](two-moments.md)
+
+A combined mean and second-moment bound yields an exact three-regime quantum illumination risk, including an interval in which both moment budgets bind.
