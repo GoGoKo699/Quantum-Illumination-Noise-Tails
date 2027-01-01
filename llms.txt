@@ -34,3 +34,7 @@ With only a positive mean bound B, the [optimal coherent-state error](science/ex
 [Result, assumptions and limitations](science/power-tails.md) · [Worked question](learning/README.md) · [Finite check](verification/check_power_tails.py)
 
 At tail index one, put brightness on every admissible scale. Compare the integral of missed returns against a single rare bright pulse. Which part of the coherent observation still carries an unknown phase?
+
+Which noise budget controls a hidden burst?
+A combined mean and second-moment bound yields an exact three-regime quantum illumination risk, including an interval in which both moment budgets bind.
+Read science/two-moments.md for the proof, learning/MILESTONES.md for the exercise and verification/README.md for the check.

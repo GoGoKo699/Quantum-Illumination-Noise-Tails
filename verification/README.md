@@ -34,3 +34,9 @@ At N = 16777216 the cost ratio Lq/Lc is about 2.001 for p = 1 and 2.534 for p = 
 ## A sharp coherent-state benchmark for a mean noise bound
 
 From the repository root run `python3 verification/check_extension.py`. The [script](check_extension.py) checks finite instances of the [argument](../science/extension.md). Its assertions do not certify the general theorem.
+
+## Which noise budget controls a hidden burst?
+
+[Proof](../science/two-moments.md)
+
+Run `python3 verification/check_two_moments.py` from the repository root using Python 3.10 or later. The test evaluates finite two-burst linear programs on a grid and compares them with the three analytic envelope pieces. The final line is `OK`. The finite test illustrates the argument. The general guarantee follows from the proof.

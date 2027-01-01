@@ -48,6 +48,12 @@ Follow the [verification instructions](verification/README.md) for the two-mode 
 
 The comparison charges transmitted photons. The construction also uses $`N`$ stored idler photons, ideal state preparation, coherent storage, mode matching and conditional linear optics. The optimality statement covers parallel probes with arbitrary retained systems and collective reception. The noise may correlate all the modes but must be independent of the preparation, including private randomness. Apparatus cost, transmitter feedback and a drifting target phase lie outside the guarantee.
 
+## Which noise budget controls a hidden burst?
+
+A combined mean and second-moment bound yields an exact three-regime quantum illumination risk, including an interval in which both moment budgets bind.
+
+[Derivation and scope](science/two-moments.md) · [Worked example](learning/MILESTONES.md#two-moments) · [Finite check](verification/check_two_moments.py)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

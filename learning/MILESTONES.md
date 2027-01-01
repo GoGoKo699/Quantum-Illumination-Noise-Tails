@@ -137,3 +137,13 @@ Return to the [learning guide](README.md) for the route from the review to the f
 **Separate phase averaging from noise revelation.** In the bright thermal burst, knowing the signal label and the total returned amplitude leaves a circular Gaussian shift of unknown phase. Show that the likelihood ratio for squared radius x is exp(−s) I₀(2√(sx)) by integrating the phase. Revealing the incident noise separately would instead allow exact subtraction and could remove the intended obstruction.
 
 [Full derivation](../science/extension.md) · [Overview](../README.md)
+
+<a name="two-moments"></a>
+
+## Which noise budget controls a hidden burst?
+
+If τ is 1/4, is a burst at brightness aNτ the most damaging choice for the two moment limits? Compare the alternative aN/2.
+
+**Solution.** A burst at aNτ spends the entire mean and contributes normalized error 2 exp(−4). A burst at aN/2 can spend only half the mean, yet contributes exp(−2)/2. The second number is larger because the stronger burst conceals the signal much more effectively.
+
+[Full argument](../science/two-moments.md) · [Check the calculation](../verification/check_two_moments.py)
